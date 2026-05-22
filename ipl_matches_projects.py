@@ -3,7 +3,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-ipl = pd.read_csv("/content/drive/MyDrive/csv files/matches.csv")
+ipl = pd.read_csv("https://github.com/nitinbundela0923/IPL-Matches-data-analysis/blob/main/matches.csv")
 ipl
 
 """Cleaning the data**"""
